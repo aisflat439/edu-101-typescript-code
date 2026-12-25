@@ -18,6 +18,8 @@ There are two things you’ll want to do before getting started: open the Web UI
 
 ### Opening the Web UI
 
+Codespaces starts Temporal CLI 1.11.0 automatically. This version fixes a blank Web UI in Chrome 158 and newer. If you created your Codespace before this change, switch to the updated branch and run **Codespaces: Rebuild Container** from the Command Palette. Once the rebuild finishes, run `temporal --version` to confirm the update.
+
 To open the Web UI, click on the "PORTS" tab near the middle of the screen (there may be a highlighted number next to it):
 
 ![4 — Ports Tab](https://raw.githubusercontent.com/temporalio/temporal-learning/refs/heads/main/static/courses/common/codespaces/4-ports-tab.png)
