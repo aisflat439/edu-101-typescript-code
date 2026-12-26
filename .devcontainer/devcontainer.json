@@ -8,6 +8,7 @@
         }
     },
     "forwardPorts": [8080, 7233, 9999],
+    "postCreateCommand": "npm ci --prefix exercises/hello-workflow/practice --include=dev --no-audit --no-fund",
     "postStartCommand": "/opt/temporal/bin/temporal server start-dev --ui-port 8080",
     "remoteEnv": {
         "PROMPT_DIRTRIM": "2"

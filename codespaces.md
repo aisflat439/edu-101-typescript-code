@@ -36,6 +36,8 @@ You should navigate to this tab any time you need to access the Web UI.
 
 ### Opening more Work Terminals
 
+Codespaces installs the first exercise's dependencies, including Node.js types, during setup. For later projects, run `npm install --include=dev` in the directory containing that project's `package.json` before opening its worker. If the editor still flags `require`, run **TypeScript: Restart TS Server** from the Command Palette.
+
 To open some work terminals, navigate back to the Codespaces tab, and click on "TERMINAL" next to the "PORTS" tab that you clicked on earlier.
 
 ![7 — Terminal Tab](https://raw.githubusercontent.com/temporalio/temporal-learning/refs/heads/main/static/courses/common/codespaces/7-terminal-tab.png)
